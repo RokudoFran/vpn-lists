@@ -1,5 +1,5 @@
 {
-  "addresses": 23326065,
+  "addresses": 23326321,
   "addresses_by_source": {
     "akamai:AS16625": 4081152,
     "akamai:AS20940": 13880000,
@@ -9,7 +9,7 @@
     "cloudflare:cloudflare": 1524736,
     "cloudflare:prefixes": 256,
     "discord:prefixes": 16384,
-    "gcore:AS199524": 117506,
+    "gcore:AS199524": 117762,
     "google:AS15169": 2640128,
     "google:AS19527": 1824512,
     "google:AS36040": 23808,
@@ -29,7 +29,7 @@
     "x_twitter:AS35995": 2560
   },
   "direct_domains": 34,
-  "prefixes": 865,
+  "prefixes": 866,
   "ripe_window_days": 14,
   "source_networks": {
     "akamai:AS16625": [
@@ -2124,6 +2124,7 @@
       "185.163.3.0/24",
       "185.188.144.0/23",
       "185.188.146.0/24",
+      "185.232.165.0/24",
       "185.244.208.0/23",
       "185.249.132.0/22",
       "188.208.32.0/23",
@@ -2491,12 +2492,12 @@
     "cloudflare:prefixes": 1,
     "discord:prefixes": 1,
     "gcore:AS199524": 450,
-    "google:AS15169": 1257,
+    "google:AS15169": 1261,
     "google:AS19527": 268,
     "google:AS36040": 85,
     "google:AS43515": 211,
     "linkedin:AS14413": 23,
-    "meta:AS32934": 236,
+    "meta:AS32934": 232,
     "meta:AS54115": 11,
     "netflix:AS2906": 250,
     "roblox:AS22697": 47,
