@@ -1,5 +1,5 @@
 {
-  "addresses": 23326321,
+  "addresses": 23326577,
   "addresses_by_source": {
     "akamai:AS16625": 4081152,
     "akamai:AS20940": 13880000,
@@ -9,7 +9,7 @@
     "cloudflare:cloudflare": 1524736,
     "cloudflare:prefixes": 256,
     "discord:prefixes": 16384,
-    "gcore:AS199524": 117762,
+    "gcore:AS199524": 118018,
     "google:AS15169": 2640128,
     "google:AS19527": 1824512,
     "google:AS36040": 23808,
@@ -29,7 +29,7 @@
     "x_twitter:AS35995": 2560
   },
   "direct_domains": 34,
-  "prefixes": 866,
+  "prefixes": 867,
   "ripe_window_days": 14,
   "source_networks": {
     "akamai:AS16625": [
@@ -2145,6 +2145,7 @@
       "199.180.206.0/23",
       "202.78.161.0/24",
       "202.78.163.0/24",
+      "202.78.165.0/24",
       "202.78.169.0/24",
       "202.78.171.0/24",
       "202.78.174.0/24",
@@ -2491,7 +2492,7 @@
     "cloudflare:cloudflare": 15,
     "cloudflare:prefixes": 1,
     "discord:prefixes": 1,
-    "gcore:AS199524": 450,
+    "gcore:AS199524": 451,
     "google:AS15169": 1261,
     "google:AS19527": 268,
     "google:AS36040": 85,
