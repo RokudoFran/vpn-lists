@@ -2482,7 +2482,7 @@
   },
   "sources": {
     "akamai:AS16625": 1798,
-    "akamai:AS20940": 3948,
+    "akamai:AS20940": 3946,
     "anthropic:AS399358": 1,
     "anthropic:AS60808": 1,
     "aws_cloudfront:cloudfront": 217,
