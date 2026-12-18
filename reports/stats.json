@@ -1,7 +1,7 @@
 {
-  "addresses": 23324528,
+  "addresses": 23324527,
   "addresses_by_source": {
-    "akamai:AS16625": 4113920,
+    "akamai:AS16625": 4114944,
     "akamai:AS20940": 13879232,
     "anthropic:AS399358": 512,
     "anthropic:AS60808": 256,
@@ -9,7 +9,7 @@
     "cloudflare:cloudflare": 1524736,
     "cloudflare:prefixes": 256,
     "discord:prefixes": 16384,
-    "gcore:AS199524": 117761,
+    "gcore:AS199524": 117760,
     "google:AS15169": 2640128,
     "google:AS19527": 1823488,
     "google:AS36040": 23808,
@@ -29,7 +29,7 @@
     "x_twitter:AS35995": 2560
   },
   "direct_domains": 34,
-  "prefixes": 860,
+  "prefixes": 859,
   "ripe_window_days": 14,
   "source_networks": {
     "akamai:AS16625": [
@@ -1099,6 +1099,7 @@
       "95.100.112.0/20",
       "95.100.164.0/22",
       "95.100.176.0/22",
+      "95.100.184.0/22",
       "95.100.224.0/20",
       "95.100.250.0/23",
       "95.101.0.0/21",
@@ -2054,7 +2055,6 @@
       "93.114.68.0/24",
       "93.114.98.0/24",
       "93.115.241.0/24",
-      "93.119.169.199/32",
       "93.119.170.0/24",
       "93.123.11.0/24",
       "93.123.17.0/24",
@@ -2481,15 +2481,15 @@
     ]
   },
   "sources": {
-    "akamai:AS16625": 1798,
-    "akamai:AS20940": 3946,
+    "akamai:AS16625": 1799,
+    "akamai:AS20940": 3951,
     "anthropic:AS399358": 1,
     "anthropic:AS60808": 1,
     "aws_cloudfront:cloudfront": 217,
     "cloudflare:cloudflare": 15,
     "cloudflare:prefixes": 1,
     "discord:prefixes": 1,
-    "gcore:AS199524": 452,
+    "gcore:AS199524": 451,
     "google:AS15169": 1275,
     "google:AS19527": 262,
     "google:AS36040": 85,
