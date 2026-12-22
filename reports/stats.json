@@ -1,7 +1,7 @@
 {
   "addresses": 23324783,
   "addresses_by_source": {
-    "akamai:AS16625": 4114944,
+    "akamai:AS16625": 4113920,
     "akamai:AS20940": 13879232,
     "anthropic:AS399358": 512,
     "anthropic:AS60808": 256,
@@ -1300,7 +1300,7 @@
       "104.115.224.0/20",
       "104.116.16.0/22",
       "104.116.172.0/22",
-      "104.119.96.0/21",
+      "104.119.96.0/22",
       "104.119.104.0/22",
       "104.119.184.0/22",
       "104.119.240.0/21",
@@ -2482,8 +2482,8 @@
     ]
   },
   "sources": {
-    "akamai:AS16625": 1799,
-    "akamai:AS20940": 3951,
+    "akamai:AS16625": 1798,
+    "akamai:AS20940": 3950,
     "anthropic:AS399358": 1,
     "anthropic:AS60808": 1,
     "aws_cloudfront:cloudfront": 217,
@@ -2492,11 +2492,11 @@
     "discord:prefixes": 1,
     "gcore:AS199524": 451,
     "google:AS15169": 1275,
-    "google:AS19527": 262,
+    "google:AS19527": 257,
     "google:AS36040": 85,
     "google:AS43515": 216,
     "linkedin:AS14413": 24,
-    "meta:AS32934": 235,
+    "meta:AS32934": 234,
     "meta:AS54115": 11,
     "netflix:AS2906": 250,
     "roblox:AS22697": 48,
