@@ -2483,7 +2483,7 @@
   },
   "sources": {
     "akamai:AS16625": 1798,
-    "akamai:AS20940": 3950,
+    "akamai:AS20940": 3951,
     "anthropic:AS399358": 1,
     "anthropic:AS60808": 1,
     "aws_cloudfront:cloudfront": 217,
@@ -2496,7 +2496,7 @@
     "google:AS36040": 85,
     "google:AS43515": 216,
     "linkedin:AS14413": 24,
-    "meta:AS32934": 234,
+    "meta:AS32934": 233,
     "meta:AS54115": 11,
     "netflix:AS2906": 251,
     "roblox:AS22697": 48,
